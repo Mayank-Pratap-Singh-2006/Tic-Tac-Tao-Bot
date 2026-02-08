@@ -231,7 +231,11 @@ box1.addEventListener("click", () => {
     return;
   }
 
-  botPlay();
+  turnText.innerHTML = "Bot Thinking...";
+
+  setTimeout(() => {
+    botPlay(); // correct function name
+  }, 1000); // 1 second delay
 });
 
 box2.addEventListener("click", () => {
@@ -260,7 +264,11 @@ box2.addEventListener("click", () => {
     return;
   }
 
-  botPlay();
+  turnText.innerHTML = "Bot Thinking...";
+
+  setTimeout(() => {
+    botPlay(); // correct function name
+  }, 1000); // 1 second delay
 });
 
 box3.addEventListener("click", () => {
@@ -289,7 +297,11 @@ box3.addEventListener("click", () => {
     return;
   }
 
-  botPlay();
+  turnText.innerHTML = "Bot Thinking...";
+
+  setTimeout(() => {
+    botPlay(); // correct function name
+  }, 1000); // 1 second delay
 });
 
 box4.addEventListener("click", () => {
@@ -318,7 +330,11 @@ box4.addEventListener("click", () => {
     return;
   }
 
-  botPlay();
+  turnText.innerHTML = "Bot Thinking...";
+
+  setTimeout(() => {
+    botPlay(); // correct function name
+  }, 1000); // 1 second delay
 });
 
 box5.addEventListener("click", () => {
@@ -347,7 +363,11 @@ box5.addEventListener("click", () => {
     return;
   }
 
-  botPlay();
+  turnText.innerHTML = "Bot Thinking...";
+
+  setTimeout(() => {
+    botPlay(); // correct function name
+  }, 1000); // 1 second delay
 });
 
 box6.addEventListener("click", () => {
@@ -376,7 +396,11 @@ box6.addEventListener("click", () => {
     return;
   }
 
-  botPlay();
+  turnText.innerHTML = "Bot Thinking...";
+
+  setTimeout(() => {
+    botPlay(); // correct function name
+  }, 1000); // 1 second delay
 });
 
 box7.addEventListener("click", () => {
@@ -405,7 +429,11 @@ box7.addEventListener("click", () => {
     return;
   }
 
-  botPlay();
+  turnText.innerHTML = "Bot Thinking...";
+
+  setTimeout(() => {
+    botPlay(); // correct function name
+  }, 1000); // 1 second delay
 });
 
 box8.addEventListener("click", () => {
@@ -434,7 +462,11 @@ box8.addEventListener("click", () => {
     return;
   }
 
-  botPlay();
+  turnText.innerHTML = "Bot Thinking...";
+
+  setTimeout(() => {
+    botPlay(); // correct function name
+  }, 1000); // 1 second delay
 });
 
 box9.addEventListener("click", () => {
@@ -463,7 +495,11 @@ box9.addEventListener("click", () => {
     return;
   }
 
-  botPlay();
+  turnText.innerHTML = "Bot Thinking...";
+
+  setTimeout(() => {
+    botPlay(); // correct function name
+  }, 1000); // 1 second delay
 });
 
 // ==================== RESTART BUTTON ====================
