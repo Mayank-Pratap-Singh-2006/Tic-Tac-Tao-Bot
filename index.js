@@ -76,11 +76,13 @@ function isFull(arr) {
   return true;
 }
 
-function minimax(board, isBotTurn) {
+// ==================== UPDATED MINIMAX ====================
+function minimax(board, isBotTurn, depth) {
   let winner = check(board);
 
-  if (winner == 2) return 10;
-  if (winner == 1) return -10;
+  // Bot = 2, Player = 1
+  if (winner == 2) return 10 - depth;  
+  if (winner == 1) return -10 + depth;  
   if (isFull(board)) return 0;
 
   if (isBotTurn) {
@@ -90,7 +92,7 @@ function minimax(board, isBotTurn) {
       for (let j = 0; j < 3; j++) {
         if (board[i][j] == 0) {
           board[i][j] = 2;
-          best = Math.max(best, minimax(board, false));
+          best = Math.max(best, minimax(board, false, depth + 1));
           board[i][j] = 0;
         }
       }
@@ -104,7 +106,7 @@ function minimax(board, isBotTurn) {
       for (let j = 0; j < 3; j++) {
         if (board[i][j] == 0) {
           board[i][j] = 1;
-          best = Math.min(best, minimax(board, true));
+          best = Math.min(best, minimax(board, true, depth + 1));
           board[i][j] = 0;
         }
       }
@@ -122,7 +124,10 @@ function bestMove(board) {
     for (let j = 0; j < 3; j++) {
       if (board[i][j] == 0) {
         board[i][j] = 2;
-        let score = minimax(board, false);
+
+        // UPDATED CALL (depth = 0)
+        let score = minimax(board, false, 0);
+
         board[i][j] = 0;
 
         if (score > bestScore) {
@@ -234,8 +239,8 @@ box1.addEventListener("click", () => {
   turnText.innerHTML = "Bot Thinking...";
 
   setTimeout(() => {
-    botPlay(); // correct function name
-  }, 1000); // 1 second delay
+    botPlay();
+  }, 1000);
 });
 
 box2.addEventListener("click", () => {
@@ -267,8 +272,8 @@ box2.addEventListener("click", () => {
   turnText.innerHTML = "Bot Thinking...";
 
   setTimeout(() => {
-    botPlay(); // correct function name
-  }, 1000); // 1 second delay
+    botPlay();
+  }, 1000);
 });
 
 box3.addEventListener("click", () => {
@@ -300,8 +305,8 @@ box3.addEventListener("click", () => {
   turnText.innerHTML = "Bot Thinking...";
 
   setTimeout(() => {
-    botPlay(); // correct function name
-  }, 1000); // 1 second delay
+    botPlay();
+  }, 1000);
 });
 
 box4.addEventListener("click", () => {
@@ -333,8 +338,8 @@ box4.addEventListener("click", () => {
   turnText.innerHTML = "Bot Thinking...";
 
   setTimeout(() => {
-    botPlay(); // correct function name
-  }, 1000); // 1 second delay
+    botPlay();
+  }, 1000);
 });
 
 box5.addEventListener("click", () => {
@@ -366,8 +371,8 @@ box5.addEventListener("click", () => {
   turnText.innerHTML = "Bot Thinking...";
 
   setTimeout(() => {
-    botPlay(); // correct function name
-  }, 1000); // 1 second delay
+    botPlay();
+  }, 1000);
 });
 
 box6.addEventListener("click", () => {
@@ -399,8 +404,8 @@ box6.addEventListener("click", () => {
   turnText.innerHTML = "Bot Thinking...";
 
   setTimeout(() => {
-    botPlay(); // correct function name
-  }, 1000); // 1 second delay
+    botPlay();
+  }, 1000);
 });
 
 box7.addEventListener("click", () => {
@@ -432,8 +437,8 @@ box7.addEventListener("click", () => {
   turnText.innerHTML = "Bot Thinking...";
 
   setTimeout(() => {
-    botPlay(); // correct function name
-  }, 1000); // 1 second delay
+    botPlay();
+  }, 1000);
 });
 
 box8.addEventListener("click", () => {
@@ -465,8 +470,8 @@ box8.addEventListener("click", () => {
   turnText.innerHTML = "Bot Thinking...";
 
   setTimeout(() => {
-    botPlay(); // correct function name
-  }, 1000); // 1 second delay
+    botPlay();
+  }, 1000);
 });
 
 box9.addEventListener("click", () => {
@@ -498,8 +503,8 @@ box9.addEventListener("click", () => {
   turnText.innerHTML = "Bot Thinking...";
 
   setTimeout(() => {
-    botPlay(); // correct function name
-  }, 1000); // 1 second delay
+    botPlay();
+  }, 1000);
 });
 
 // ==================== RESTART BUTTON ====================
